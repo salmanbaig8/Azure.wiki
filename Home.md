@@ -4,3 +4,6 @@ https://docs.microsoft.com/en-us/azure/azure-functions/functions-create-first-az
 func --version
 az --version
 az login
+
+Fetch App settings to local code
+func azure functionapp fetch-app-settings <functionappname>
